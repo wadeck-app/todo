@@ -1,0 +1,20 @@
+node_modules/
+.idea/
+dist/
+dist-bundle/
+dist-module/
+dist-types/
+*.tsbuildinfo
+*.log
+# Local dev server data of app-core-cli dev
+.app-core-dev/
+# Protected directory for secrets (.env.local, credentials, tokens)
+_secrets_/
+.env*
+# Git Bash (MSYS2) crash dumps
+*.stackdump
+# Claude Code session files
+.claude/w-guardrails/
+.claude/logs/
+# Flow run artifacts (never versioned; the factory flows live outside this repo)
+.flow/

@@ -1,0 +1,31 @@
+{
+  "name": "@wadeck-app/todo",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "check": "npm run check --workspace=packages/app-module-todo",
+    "bundle": "npm run bundle --workspaces --if-present",
+    "violations": "violations check",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@wadeck-app/app-core-cli": "latest",
+    "@wadeck-app/app-core-sdk": "latest",
+    "@wadeck-app/violations-cli": "latest",
+    "@wadeck-app/violations-rules": "latest",
+    "esbuild": "^0.27.2",
+    "rimraf": "^6.0.1",
+    "typescript": "^7.0.0",
+    "vitest": "^4.0.14"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@wadeck-app/app-module-todo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist-module"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "check": "app-core-cli check .",
+    "bundle": "app-core-cli package .",
+    "test": "vitest run --passWithNoTests",
+    "clean": "rimraf dist-module"
+  },
+  "dependencies": {
+    "@wadeck-app/todo-core": "*"
+  }
+}

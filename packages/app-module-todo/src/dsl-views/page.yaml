@@ -1,0 +1,7 @@
+$sources:
+  ping:
+    url: GET /api/modules/todo/ping
+
+$type: VerticalStack
+items:
+  - { $type: Badge, label: $sources.ping.ok }

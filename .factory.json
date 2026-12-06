@@ -1,0 +1,10 @@
+{
+	"version": 1,
+	"gates": [
+		{ "name": "build", "command": "npm run build" },
+		{ "name": "test", "command": "npm test" },
+		{ "name": "violations", "command": "npm run violations" },
+		{ "name": "check", "command": "npm run check" }
+	],
+	"bundle": "npm run bundle"
+}
